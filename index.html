@@ -1,0 +1,44 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>COUNTRY GUIDE APP</title>
+ </head>
+ <body>
+    
+<div class="container">
+    <h1>COUNTRY GUIDE APP</h1>
+    <!-- <h2>USING HTNL CSS JS</h2> -->
+    <div class="input-group">
+        <input id="countryInput" type="text" placeholder="ENTER COUNTRY NAME">
+        <button id="searchBtn">SEARCH</button>
+    </div>
+
+    <div id="countryInfo" class="hide">
+
+        <div id="flex">
+            <div class="info-container">
+                <h2 id="countryName"></h2>
+            </div>
+            <div class="info-container">
+                <img id="countryFlag" alt="flag">
+            </div>
+        </div>
+
+        <p><strong>Capital:</strong> <span id="capital"></span></p>
+        <p><strong>Population:</strong> <span id="population"></span></p>
+        <p><strong>Currency:</strong> <span id="currency"></span></p>
+        <p><strong>Language:</strong> <span id="language"></span></p>
+        <p><strong>Continent:</strong> <span id="continent"></span></p>
+
+    </div>
+
+    <p id="errorMessage" class="hide">Country not found. Please try again....</p>
+</div>
+
+
+    <script src="script.js"></script>
+ </body>
+ </html>
